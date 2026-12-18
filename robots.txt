@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://genghiskhan3.github.io/hidden-warranty/sitemap.xml
