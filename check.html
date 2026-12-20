@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check a repair invoice for warranty refunds – Hidden Warranty Finder</title><meta name="description" content="Paste or open a car repair invoice to see whether a carmaker warranty extension covers it and refunds the repair."><link rel="canonical" href="https://genghiskhan3.github.io/hidden-warranty/check.html"><meta property="og:type" content="website"><meta property="og:title" content="Check a repair invoice for warranty refunds – Hidden Warranty Finder"><meta property="og:description" content="Paste or open a car repair invoice to see whether a carmaker warranty extension covers it and refunds the repair."><meta property="og:url" content="https://genghiskhan3.github.io/hidden-warranty/check.html"><meta property="og:site_name" content="Hidden Warranty Finder"><link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/site.css"><link rel="alternate" type="application/rss+xml" title="New programs" href="feed.xml">
+</head><body>
+<header class="top"><a class="brand" href="index.html">Hidden Warranty Finder</a><nav><a href="index.html#find">Find your car</a><a href="check.html">Check a receipt</a><a href="about.html">About</a><a href="feed.xml">RSS</a></nav></header>
+<main><h1>Check a repair invoice</h1>
+<p>Paid for a repair and wondering if the maker covers it? Paste the invoice text or open the PDF. We find the VIN, date, mileage,
+total and parts, and match them to every warranty extension for your car. <b>This runs in your browser: the invoice isn't uploaded.</b></p>
+<section class="panel"><form class="letter check" onsubmit="return false">
+<label>Invoice PDF, scan or photo<input type="file" id="rc-file" accept="application/pdf,image/*"></label>
+<label>Or paste the invoice text<textarea id="rc-text" rows="10" placeholder="Paste the repair order here"></textarea></label>
+<label>VIN<input id="rc-vin" maxlength="17" autocomplete="off" spellcheck="false"></label>
+<p><button type="button" id="rc-vin-lookup">Look up my VIN at NHTSA</button> <span class="meta">Optional. Sends only the VIN
+to NHTSA's public decoder, to get the exact model.</span></p><p id="rc-vin-msg" class="meta" aria-live="polite"></p></form>
+<div id="rc-facts" aria-live="polite"></div><div id="rc-results" aria-live="polite"></div></section>
+<p class="meta">Matching is by make, model, year and part names, so it can miss a program or show one that doesn't apply.
+Open the program and read the bulletin before you claim.</p>
+<script src="assets/check.js"></script></main>
+<footer><p>Hidden Warranty Finder is an independent, unofficial index. It is not affiliated with NHTSA or any carmaker. Summaries are made
+automatically from the makers' public bulletins and can be wrong: always read the bulletin and confirm with the dealer or the maker
+before you rely on it. Data: NHTSA Manufacturer Communications (public domain).</p>
+<p>Free, no ads, no tracking. If it saved you money, <a href="https://ko-fi.com/tmjn_" rel="noopener">you can support it</a>.</p></footer></body></html>

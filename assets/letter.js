@@ -29,6 +29,13 @@
       "Sincerely,", "", v("name") || blank("your name")
     ].join("\n");
   }
+  // details carried over from the receipt checker in the address's #fragment (never sent to a server)
+  const hash = location.hash.split("?")[1];
+  if (hash) {
+    new URLSearchParams(hash).forEach((val, key) => { const el = form.elements[key]; if (el && !el.value && val.length < 200) el.value = val; });
+    const sec = document.getElementById("letter");
+    if (sec) setTimeout(() => sec.scrollIntoView(), 0);
+  }
   const update = () => { out.value = letter(); };
   form.addEventListener("input", update);
   update();

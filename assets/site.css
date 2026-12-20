@@ -44,3 +44,7 @@ button, .button { cursor: pointer; display: inline-block; text-decoration: none;
 .button { background: var(--accent); color: #fff; }
 @media print { .top, footer, form, button, .button, nav, .panel:not(#letter) { display: none !important; } #letter { border: 0; }
   textarea#letter-out { border: 0; height: auto; } main > *:not(#letter) { display: none; } }
+/* receipt checker: one column, the invoice box full width */
+form.check { display: block; }
+form.check label { display: block; margin-bottom: 12px; }
+form.check textarea, form.check input:not([type=file]) { width: 100%; box-sizing: border-box; }
